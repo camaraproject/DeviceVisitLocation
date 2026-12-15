@@ -1,3 +1,4 @@
 | Org                    | Name                                      | GitHub Username        |
 | -----------------------| ------------------------------------------| -----------------------|
-| §company§ | §name§ | §github_username§ |
+| China Unicom | Yang Fan | chinaunicomyangfan |
+| China Unicom | Xiao Dongrui | ChinaUnicomXiaoDongrui |
